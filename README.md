@@ -1,3 +1,17 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&animation=twinkling&color=0:1A1B26,50:3B4261,100:5B7CFA&height=180&section=header&text=MEvidence&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=Flutter%20%C2%B7%20Android%20%C2%B7%20SQLite&descAlignY=66&descSize=18" width="100%" alt="MEvidence Banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=800&color=7AA2F7&center=true&vCenter=true&repeat=true&width=760&lines=Evidence+pr%C3%A1ce%2C+cest+a+materi%C3%A1lu+v+ter%C3%A9nu;ARES+podle+I%C4%8CO+%7C+Nominatim+%2B+OSRM;M%C4%9Bs%C3%AD%C4%8Dn%C3%AD+zak%C3%A1zky+%26+automatick%C3%A9+aktualizace" alt="Typing SVG"/>
+
+<br/>
+
+<a href="https://github.com/michalnnn/MEvidence/releases/latest"><img src="https://img.shields.io/badge/APK-St%C3%A1hnout_posledn%C3%AD-238636?style=for-the-badge&logo=android&logoColor=white" alt="APK"/></a>
+<a href="https://github.com/michalnnn/MEvidence/releases"><img src="https://img.shields.io/badge/Releases-V%C5%A1echna_vyd%C3%A1n%C3%AD-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Releases"/></a>
+<img src="https://img.shields.io/badge/Flutter-SQLite-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+
+</div>
+
 # MEvidence
 
 **Mobilní evidence práce, cest a materiálu pro práci v terénu.**
@@ -6,7 +20,7 @@ MEvidence pomáhá vést pracovní záznamy u zákazníků, počítat dopravné 
 
 [Stáhnout poslední APK](https://github.com/michalnnn/MEvidence/releases/latest) · [Všechna vydání](https://github.com/michalnnn/MEvidence/releases)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1B26,50:5B7CFA,100:1A1B26&height=3&section=header" width="100%" alt="Divider"/>
 
 ## Obsah
 
@@ -22,6 +36,8 @@ MEvidence pomáhá vést pracovní záznamy u zákazníků, počítat dopravné 
 - [Sestavení ze zdrojového kódu](#sestavení-ze-zdrojového-kódu)
 - [Řešení potíží](#řešení-potíží)
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=1800&pause=1200&color=3DDC84&center=false&vCenter=true&repeat=true&width=420&lines=%3E%20Modul%3A+Co+aplikace+um%C3%AD" alt="Section anim"/>
+
 ## Co aplikace umí
 
 - **Měsíční přehled** ukazuje hodiny, kilometry, návštěvy a dopravné bez DPH za aktuální měsíc.
@@ -34,6 +50,8 @@ MEvidence pomáhá vést pracovní záznamy u zákazníků, počítat dopravné 
 - **Vzhled a jazyk** lze přepnout mezi světlým, tmavým a systémovým režimem a mezi češtinou a angličtinou.
 - **Aktualizace** se kontrolují při otevření a návratu do aplikace. Ruční kontrola je dole v Nastavení.
 
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:5B7CFA,100:1A1B26&height=28&section=header" width="100%" alt="Divider"/>
+
 ## První použití
 
 1. Nainstaluj APK z [posledního vydání](https://github.com/michalnnn/MEvidence/releases/latest). V části **Assets** vyber soubor s příponou `.apk`.
@@ -43,6 +61,8 @@ MEvidence pomáhá vést pracovní záznamy u zákazníků, počítat dopravné 
 5. Ulož záznam. Najdeš ho v Historii a v měsíční zakázce daného zákazníka.
 
 Android může při ruční instalaci APK požádat o povolení instalace z daného zdroje. Před instalací zkontroluj, že soubor pochází z tohoto vydání.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=1800&pause=1200&color=7AA2F7&center=false&vCenter=true&repeat=true&width=440&lines=%3E%20ARES+lookup+%7C+I%C4%8CO+8+m%C3%ADst" alt="ARES anim"/>
 
 ## Práce se zákazníky
 
@@ -59,6 +79,8 @@ Tlačítko pro výpočet trasy doplní silniční vzdálenost jedním směrem. V
 V části **Zboží / materiál** přidej tlačítkem plus další řádky. Každý řádek má název, množství a cenu za jednotku. Materiál z formuláře se ukládá v kusech a přiřazuje se k pracovnímu záznamu. Prázdné řádky se neukládají.
 
 > Při volbě jiného měsíce formulář používá dnešní den v daném měsíci, případně poslední den kratšího měsíce. Samostatný výběr dne formulář zatím nenabízí.
+
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:1A1B26,100:5B7CFA&height=28&section=header" width="100%" alt="Divider"/>
 
 ## Měsíční zakázky
 
@@ -82,6 +104,8 @@ Historii obnovíš tažením dolů nebo tlačítkem obnovit. Před smazáním pr
 
 Nastavení se ukládá do místní databáze telefonu.
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=1800&pause=1200&color=5B7CFA&center=false&vCenter=true&repeat=true&width=480&lines=Checking+GitHub+Releases...+v1.2.0+ready" alt="Update anim"/>
+
 ## Aktualizace
 
 Při otevření a návratu do aplikace se kontroluje poslední stabilní vydání v [GitHub Releases](https://github.com/michalnnn/MEvidence/releases). Pokud má vyšší verzi a obsahuje APK, v Přehledu se objeví tlačítko **Aktualizovat aplikaci**. Při nedostupném připojení se automatický banner nezobrazí. Ruční kontrola v Nastavení oznámí chybu.
@@ -96,6 +120,8 @@ Zákazníci, práce, zakázky, materiál a nastavení jsou uloženy v SQLite v t
 
 Internet se používá pro ARES, vyhledání adres přes Nominatim, trasování přes OSRM a kontrolu vydání na GitHubu. Při výpočtu trasy jsou adresy odeslány službě pro jejich vyhledání. Běžné zadávání a prohlížení místních záznamů připojení nepotřebuje.
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3DDC84,50:02569B,100:5B7CFA&height=3&section=header" width="100%" alt="Build divider"/>
+
 ## Sestavení ze zdrojového kódu
 
 Potřebuješ Flutter s Dart SDK odpovídajícím omezení v `pubspec.yaml`, Android SDK a Javu kompatibilní s Gradlem projektu.
@@ -103,40 +129,3 @@ Potřebuješ Flutter s Dart SDK odpovídajícím omezení v `pubspec.yaml`, Andr
 ```bash
 flutter pub get
 flutter build apk --release
-```
-
-Výsledné APK najdeš v `build/app/outputs/flutter-apk/app-release.apk`. Pro vývoj na připojeném zařízení lze použít `flutter run`.
-
-Současná konfigurace release sestavení používá vývojový podpisový klíč. Pro dlouhodobé vydávání nastav stálý vlastní klíč a bezpečně jej uchovej. Změna klíče u již nainstalované aplikace zabrání běžné aktualizaci přes původní instalaci. Klíče a hesla neukládej do veřejného repozitáře.
-
-### Přehled souborů
-
-| Umístění | Účel |
-| --- | --- |
-| `lib/main.dart` | Obrazovky, formuláře a místní databáze |
-| `lib/app_updates.dart` | Kontrola vydání na GitHubu |
-| `android/app/src/main/` | Android integrace, manifest a ikona |
-| `pubspec.yaml` | Verze aplikace a závislosti |
-
-## Řešení potíží
-
-### Trasa se nevypočítá
-
-Zkontroluj internet, uloženou adresu bydliště a adresu zákazníka. Pokud vyhledání adresy nebo trasování selže, můžeš kilometry zadat ručně.
-
-### ARES nic nenajde
-
-Zkontroluj osm číslic IČO a připojení. Název a adresu lze vyplnit ručně.
-
-### Aktualizace se nezobrazuje
-
-Ověř, že má vydání vyšší tag ve formátu `v1.2.0`, je zveřejněné a obsahuje APK v Assets. Ověř také, že nainstalovaná verze už obsahuje funkci kontroly aktualizací. Při chybě připojení použij ruční kontrolu v Nastavení.
-
-### Android odmítne aktualizaci
-
-Zkontroluj, že APK má stejné ID aplikace, vyšší číslo sestavení a stejný podpis jako nainstalovaná verze. Před případnou odinstalací počítej s rizikem ztráty místních dat.
-
----
-
-**MEvidence** · Flutter · Android · SQLite
-
