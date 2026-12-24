@@ -1,51 +1,64 @@
 <div align="center">
 
-# ⚡ MEvidence
+<!-- Hlavní nadpis s animovanou čárou / bannerem -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B26,50:3B4261,100:5B7CFA&height=200&section=header&text=MEvidence&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Chytr%C3%A1%20evidence%20pr%C3%A1ce%2C%20kilometr%C5%AF%20a%20n%C3%A1v%C5%A1t%C4%9Bv%20v%20ter%C3%A9nu&descAlignY=62&descSize=20" width="100%" alt="MEvidence Banner"/>
 
-**Chytrá a rychlá mobilní aplikace pro evidenci práce, ujetých kilometrů a návštěv u zákazníků.**
+<br/>
 
-![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-5B7CFA?style=for-the-badge)
-![Theme](https://img.shields.io/badge/UI-Dark_Mode-1A1B26?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+<!-- Odznaky (Badges) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Platforma-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+  <img src="https://img.shields.io/badge/Stav-Aktivn%C3%AD%20v%C3%BDvoj-5B7CFA?style=for-the-badge" alt="Status"/>
+  <img src="https://img.shields.io/badge/Design-Dark%20Mode-1A1B26?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Dark Mode"/>
+  <img src="https://img.shields.io/badge/Licence-MIT-blue?style=for-the-badge" alt="Licence"/>
+</p>
+
+<!-- Rychlá navigace -->
+<p align="center">
+  <a href="#-o-projektu"><b>O projektu</b></a> •
+  <a href="#-klíčové-funkce"><b>Funkce</b></a> •
+  <a href="#-jak-to-vypadá-v-praxi"><b>Workflow</b></a> •
+  <a href="#-technologie"><b>Technologie</b></a> •
+  <a href="#-instalace-a-spuštění"><b>Instalace</b></a> •
+  <a href="#-roadmap"><b>Roadmap</b></a>
+</p>
 
 </div>
 
 ---
 
-## ✨ O projektu
+## 🎯 O projektu
 
-**MEvidence** vznikla s jediným cílem: odstranit zbytečnou papírovou agendu a nabídnout přehledný nástroj pro každodenní evidenci v terénu. Vše důležité — od odpracovaných hodin po dopravné — máš pod palcem během pár vteřin.
+> **Konec papírovým blokům, ztraceným účtenkám a složitým tabulkám.**
+
+**MEvidence** je moderní mobilní aplikace navržená speciálně pro techniky, servisáky, řemeslníky a všechny, kdo pracují v terénu. Umožňuje během pár vteřin zaznamenat odpracované hodiny, ujeté kilometry i navštíveného zákazníka — a okamžitě ti ukáže přesný měsíční souhrn včetně **dopravného bez DPH**.
+
+Vše je postaveno na **rychlosti**, **přehlednosti** a **čistém tmavém režimu**, který šetří oči i baterii telefonu na cestách.
 
 ---
 
-## 🚀 Hlavní funkce
+## 🚀 Klíčové funkce
 
-| | Funkce | Popis |
+| Ikona | Funkce | Detailní popis |
 | :---: | :--- | :--- |
-| 📊 | **Měsíční přehled** | Okamžitý souhrn odpracovaných hodin, ujetých km, návštěv a dopravného bez DPH. |
-| 👥 | **Správa zákazníků** | Přehledná databáze klientů s rychlým přiřazením ke konkrétní zakázce. |
-| ➕ | **Rychlé zadávání** | Nový záznam přidáš jedním klepnutím přes tlačítko `+ Nová práce` nebo spodní lištu. |
-| 🕒 | **Historie záznamů** | Kompletní výpis všech minulých návštěv a odvedené práce na jednom místě. |
-| ⚙️ | **Nastavení** | Přizpůsobení aplikace podle vlastních potřeb a sazeb. |
+| 📊 | **Měsíční přehled** | Na hlavní obrazovce okamžitě vidíš statistiky aktuálního měsíce: **odpracované hodiny**, **ujeté kilometry**, **počet návštěv** a celkové **dopravné bez DPH**. |
+| 👥 | **Správa zákazníků** | Přehledná databáze všech klientů. Při zadávání nové zakázky zákazníka vybereš na jedno klepnutí bez zdlouhavého vypisování. |
+| ➕ | **Rychlé zadávání** | Plovoucí tlačítko `+ Nová práce` na hlavní obrazovce i v dolní liště tě okamžitě přenese do formuláře pro nový záznam. |
+| 🕒 | **Historie záznamů** | Kompletní chronologický výpis všech minulých návštěv, zakázek a kilometrů. Máš vždy stoprocentní přehled, kde a kdy jsi byl. |
+| ⚙️ | **Chytré nastavení** | Možnost přizpůsobit si aplikaci podle vlastních potřeb — včetně sazeb pro výpočet dopravného a dalších preferencí. |
+| 🌙 | **Nativní Dark Mode** | Moderní tmavý design s vysokým kontrastem pro pohodlné ovládání ve dne i v noci. |
 
 ---
 
-## 🛠️ Technologie
+## 🔄 Jak to vypadá v praxi
 
-> *Doplň podle toho, v čem aplikaci stavíš (řádky, které nepoužíváš, klidně smaž):*
-
-* **Frontend / Mobile:** Kotlin / Jetpack Compose *(nebo Flutter / React Native)*
-* **Lokální databáze:** Room / SQLite
-* **Design:** Material Design 3 (Dark Mode)
-
----
-
-## 📦 Instalace a spuštění
-
-```bash
-# 1. Naklonování repozitáře
-git clone [https://github.com/michalnnn/MEvidence.git](https://github.com/michalnnn/MEvidence.git)
-
-# 2. Přechod do složky projektu
-cd MEvidence
+```text
+  [ Otevření aplikace ]
+           │
+           ▼
+  [ Měsíční přehled ]  ◄─── Okamžitý stav hodin, km, návštěv a dopravného
+           │
+           ├──► [ + Nová práce ] ──► Výběr zákazníka ──► Zadání času a km ──► Uloženo!
+           ├──► [ Zákazníci ]    ──► Přidání / úprava klientů
+           ├──► [ Historie ]     ──► Kontrola minulých záznamů
+           └──► [ Nastavení ]    ──► Úprava sazeb a konfigurace
