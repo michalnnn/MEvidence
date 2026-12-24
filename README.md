@@ -1,30 +1,51 @@
-# MEvidence
+<div align="center">
 
-Jednoduchá a přehledná mobilní aplikace pro evidenci práce, ujetých kilometrů a návštěv u zákazníků. Navržena s důrazem na rychlé zadávání a čistý tmavý design.
+# ⚡ MEvidence
 
-## Hlavní funkce
+**Chytrá a rychlá mobilní aplikace pro evidenci práce, ujetých kilometrů a návštěv u zákazníků.**
 
-* **Měsíční přehled:** Rychlý souhrn aktuálního měsíce na jednom místě (odpracované hodiny, ujeté kilometry, počet návštěv a dopravné bez DPH).
-* **Správa zákazníků:** Přehledná databáze klientů pro snadné přiřazování k jednotlivým zakázkám.
-* **Rychlé zadávání nové práce:** Intuitivní formulář přístupný přímo z hlavní obrazovky přes tlačítko `+ Nová práce` nebo spodní navigaci.
-* **Historie záznamů:** Kompletní výpis předchozích návštěv a odvedené práce s možností zpětné kontroly.
-* **Nastavení:** Přizpůsobení aplikace podle vlastních potřeb (např. sazby za dopravné).
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-5B7CFA?style=for-the-badge)
+![Theme](https://img.shields.io/badge/UI-Dark_Mode-1A1B26?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-## Ukázka aplikace
+</div>
 
-| Hlavní přehled |
-| :---: |
-| <img src="odkaz-na-tvuj-screenshot.jpg" width="300" alt="MEvidence - Přehled"> |
+---
 
-*(Tip: Nahraj screenshot do repozitáře nebo přímo do editoru README na GitHubu a nahraď odkaz výše.)*
+## ✨ O projektu
 
-## Použité technologie
+**MEvidence** vznikla s jediným cílem: odstranit zbytečnou papírovou agendu a nabídnout přehledný nástroj pro každodenní evidenci v terénu. Vše důležité — od odpracovaných hodin po dopravné — máš pod palcem během pár vteřin.
 
-* *Doplň platformu / framework (např. Android, Kotlin / Jetpack Compose / Flutter)*
-* *Doplň databázi / úložiště (např. Room, SQLite, Firebase)*
+---
 
-## Instalace a spuštění
+## 🚀 Hlavní funkce
 
-1. Naklonuj repozitář:
-   ```bash
-   git clone [https://github.com/TVOJE-JMENO/MEvidence.git](https://github.com/TVOJE-JMENO/MEvidence.git)
+| | Funkce | Popis |
+| :---: | :--- | :--- |
+| 📊 | **Měsíční přehled** | Okamžitý souhrn odpracovaných hodin, ujetých km, návštěv a dopravného bez DPH. |
+| 👥 | **Správa zákazníků** | Přehledná databáze klientů s rychlým přiřazením ke konkrétní zakázce. |
+| ➕ | **Rychlé zadávání** | Nový záznam přidáš jedním klepnutím přes tlačítko `+ Nová práce` nebo spodní lištu. |
+| 🕒 | **Historie záznamů** | Kompletní výpis všech minulých návštěv a odvedené práce na jednom místě. |
+| ⚙️ | **Nastavení** | Přizpůsobení aplikace podle vlastních potřeb a sazeb. |
+
+---
+
+## 🛠️ Technologie
+
+> *Doplň podle toho, v čem aplikaci stavíš (řádky, které nepoužíváš, klidně smaž):*
+
+* **Frontend / Mobile:** Kotlin / Jetpack Compose *(nebo Flutter / React Native)*
+* **Lokální databáze:** Room / SQLite
+* **Design:** Material Design 3 (Dark Mode)
+
+---
+
+## 📦 Instalace a spuštění
+
+```bash
+# 1. Naklonování repozitáře
+git clone [https://github.com/TVOJE-JMENO/MEvidence.git](https://github.com/TVOJE-JMENO/MEvidence.git)
+
+# 2. Přechod do složky projektu
+cd MEvidence
