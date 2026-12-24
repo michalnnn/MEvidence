@@ -45,7 +45,7 @@
 
 ```bash
 # 1. Naklonování repozitáře
-git clone [https://github.com/TVOJE-JMENO/MEvidence.git](https://github.com/TVOJE-JMENO/MEvidence.git)
+git clone [https://github.com/michalnnn/MEvidence.git](https://github.com/michalnnn/MEvidence.git)
 
 # 2. Přechod do složky projektu
 cd MEvidence
