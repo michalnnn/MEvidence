@@ -20,8 +20,8 @@ MEvidence pomáhá vést pracovní záznamy u zákazníků, počítat dopravné 
 
 [Stáhnout poslední APK](https://github.com/michalnnn/MEvidence/releases/latest) · [Všechna vydání](https://github.com/michalnnn/MEvidence/releases)
 
-> [!CAUTION]
-> **Disclaimer:** This tool was created using AI. Use it at your own risk.
+> > [!UPOZORNĚNÍ:]
+> **Upozornění:** Tento nástroj byl vytvořen pomocí AI. Používejte jej na vlastní riziko.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1B26,50:5B7CFA,100:1A1B26&height=3&section=header" width="100%" alt="Divider"/>
 
