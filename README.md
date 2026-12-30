@@ -20,8 +20,9 @@ MEvidence pomáhá vést pracovní záznamy u zákazníků, počítat dopravné 
 
 [Stáhnout poslední APK](https://github.com/michalnnn/MEvidence/releases/latest) · [Všechna vydání](https://github.com/michalnnn/MEvidence/releases)
 
-> > [!UPOZORNĚNÍ:]
-> **Upozornění:** Tento nástroj byl vytvořen pomocí AI. Používejte jej na vlastní riziko.
+<br/>
+
+<img src="https://img.shields.io/badge/UPOZORN%C4%9AN%C3%8D-Tento_n%C3%A1stroj_byl_vytvo%C5%99en_pomoc%C3%AD_AI._Pou%C5%BE%C3%ADvejte_jej_na_vlastn%C3%AD_riziko.-D93025?style=for-the-badge" alt="Upozornění: Tento nástroj byl vytvořen pomocí AI. Používejte jej na vlastní riziko."/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1B26,50:5B7CFA,100:1A1B26&height=3&section=header" width="100%" alt="Divider"/>
 
@@ -132,3 +133,6 @@ Potřebuješ Flutter s Dart SDK odpovídajícím omezení v `pubspec.yaml`, Andr
 ```bash
 flutter pub get
 flutter build apk --release
+```
+
+## Řešení potíží
